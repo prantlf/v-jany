@@ -1,5 +1,11 @@
 module jany
 
+@[attribute]
+pub struct NoOverflow {}
+
+@[attribute]
+pub struct Nullable {}
+
 pub struct MarshalOpts {
 pub:
 	enums_as_names bool

@@ -137,9 +137,9 @@ fn unmarshal_struct[T](_ T, a Any, opts &UnmarshalOpts) !T {
 				required = true
 			} else if attr == 'skip' {
 				skip = true
-			} else if attr == 'nullable' {
+			} else if attr == 'Nullable' {
 				nullable = true
-			} else if attr == 'nooverflow' {
+			} else if attr == 'NoOverflow' {
 				nooverflow = true
 			}
 		}

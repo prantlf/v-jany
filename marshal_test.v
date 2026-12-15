@@ -319,8 +319,8 @@ struct Attributes {
 	bool   bool @[skip]
 	string string
 	f64    f64 @[json: float; required]
-	u8     u8  @[nooverflow]
-	u16    u16 @[nullable]
+	u8     u8  @[NoOverflow]
+	u16    u16 @[Nullable]
 }
 
 fn test_attributes() {
