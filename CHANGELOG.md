@@ -1,5 +1,17 @@
 # Changes 
 
+## [0.4.0](https://github.com/prantlf/v-jany/compare/v0.3.0...v0.4.0) (2026-12-15)
+
+### Bug Fixes
+
+* Work around bugs in V ([0bc2138](https://github.com/prantlf/v-jany/commit/0bc21381da173cb8dd68df5b213ca4b8839eeb8e))
+
+### BREAKING CHANGES
+
+Attribute "nullable" had to be renamed to "Nullable".
+Attribute "nooverflow" had to be renamed to "NoOverflow". The
+attributes have to be imported to files where they are used.
+
 ## [0.3.0](https://github.com/prantlf/v-jany/compare/v0.2.4...v0.3.0) (2026-07-19)
 
 ### Features
